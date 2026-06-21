@@ -1,0 +1,13 @@
+2026-06-20 23:33:51.205484+03:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Таблица "TEST" уже существует
+Table "TEST" already exists; SQL statement:
+CREATE TABLE TEST(ID INT PRIMARY KEY,
+   NAME VARCHAR(255)) [42101-240]
+2026-06-21 09:26:49.507078+03:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Синтаксическая ошибка в выражении SQL "SHOW [*]TABEL"
+Syntax error in SQL statement "SHOW [*]TABEL"; SQL statement:
+SHOW TABEL [42000-240]
+2026-06-21 09:27:09.524716+03:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Синтаксическая ошибка в выражении SQL "SHOW [*]TABELS"
+Syntax error in SQL statement "SHOW [*]TABELS"; SQL statement:
+SHOW TABELS [42000-240]
